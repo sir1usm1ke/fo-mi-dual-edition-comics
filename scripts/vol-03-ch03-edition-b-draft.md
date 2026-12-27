@@ -1,3 +1,5 @@
+> [DRAFT] EDITABLE — not canon. Do not treat as locked.
+
 # Volume 3 · Chapter Three: The Warm Ground
 **Edition B — Mature Graphic Novel (Akira-inspired).** Adapted from DRAFT prose (editable, not canon-locked). 12 pages. Per the editorial rules, this script ends where the draft ends. The chapter's ending is marked truncated in the source; nothing is invented past it.
 

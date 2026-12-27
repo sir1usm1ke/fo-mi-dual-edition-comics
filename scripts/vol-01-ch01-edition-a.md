@@ -1,3 +1,5 @@
+> LOCKED — canon, Volumes 1-2. Do not edit without Michael's sign-off.
+
 # Volume 1 · Chapter One: The Lady of Light
 **Edition A — Kids Interactive Comic (Spawn-inspired).** Adapted from locked canon (Prologue + Chapter One). 12 pages. One interactive moment every two to three pages. All choice roads arrive where the story is going; nothing is a punishment, only a weight.
 

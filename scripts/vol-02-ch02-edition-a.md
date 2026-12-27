@@ -1,3 +1,5 @@
+> LOCKED — canon, Volumes 1-2. Do not edit without Michael's sign-off.
+
 # Volume 2 · Chapter Two: The Crossing
 **Edition A — Kids Interactive Comic (Spawn-inspired).** Adapted from locked canon (Chapter Two). 10 pages.
 

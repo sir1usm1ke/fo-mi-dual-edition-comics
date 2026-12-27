@@ -36,8 +36,9 @@ drafts/                       Volumes 3–4, EDITABLE DRAFTS (verbatim from the 
 bibles/                       editorial rules, canon/prop sheet, Edition A and B style bibles,
                               continuity audit, and the origin's route-design note
 scripts/
-  edition-a/vol-01-ch01.md … vol-04-ch04.md    comic scripts, kids interactive edition
-  edition-b/vol-01-ch01.md … vol-04-ch04.md    comic scripts, mature graphic novel edition
+  vol-01-ch01-edition-a.md … vol-04-ch04-edition-a-draft.md   kids interactive (Spawn-inspired) edition
+  vol-01-ch01-edition-b.md … vol-04-ch04-edition-b-draft.md   mature graphic novel (Akira-inspired) edition
+  vols 1–2 LOCKED canon; vols 3–4 carry a -draft suffix and a [DRAFT] EDITABLE marker
 ```
 
 ## Editorial lock (short version)

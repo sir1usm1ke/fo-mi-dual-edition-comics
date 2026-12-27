@@ -1,3 +1,5 @@
+> [DRAFT] EDITABLE — not canon. Do not treat as locked.
+
 # Volume 4 · Chapter Four: The Lilly Road
 **Edition A — Kids Interactive Comic (Spawn-inspired).** Adapted from DRAFT prose (editable, not canon-locked). 10 pages. The fork stays visible; the script follows the west fire, like the prose.
 

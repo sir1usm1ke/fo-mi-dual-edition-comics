@@ -1,3 +1,5 @@
+> LOCKED — canon, Volumes 1-2. Do not edit without Michael's sign-off.
+
 # Volume 1 · Chapter One: The Lady of Light
 **Edition B — Mature Graphic Novel (Akira-inspired).** Adapted from locked canon (Prologue + Chapter One). 14 pages. Read-straight: no choice boxes. Dense linework, cinematic pacing, sound drawn as panel. No gore. Light is spent like money.
 

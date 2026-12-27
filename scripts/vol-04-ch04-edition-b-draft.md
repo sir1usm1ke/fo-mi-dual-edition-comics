@@ -1,3 +1,5 @@
+> [DRAFT] EDITABLE — not canon. Do not treat as locked.
+
 # Volume 4 · Chapter Four: The Lilly Road
 **Edition B — Mature Graphic Novel (Akira-inspired).** Adapted from DRAFT prose (editable, not canon-locked). 12 pages. Read-straight. The fork stays visible; the book follows the west fire, like the prose.
 
