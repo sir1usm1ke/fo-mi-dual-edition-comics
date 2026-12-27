@@ -143,16 +143,17 @@ function volButtons(state){
     b.classList.toggle("active",state.vols.includes(v));
   });
   const lockChip=document.getElementById("lockchip");
-  lockChip.style.display=state.lock?"inline-block":"none";
+  if(lockChip)lockChip.style.display=state.lock?"inline-block":"none";
   document.getElementById("edA").classList.toggle("active",state.ed==="A");
   document.getElementById("edB").classList.toggle("active",state.ed==="B");
 }
 
 async function render(){
-  const state=readHash();writeHash(state);volButtons(state);
+  const state=readHash();writeHash(state);
   const main=document.getElementById("main");main.innerHTML="";
   const lockChipHTML=state.lock?" <span class='chip lockchip' id='lockchip'>Volumes 1&ndash;2 canon lock</span>":" <span id='lockchip' style='display:none'></span>";
   main.insertAdjacentHTML("beforeend","<div style='font-family:Helvetica,Arial,sans-serif;font-size:.78rem;color:#6b7280'>Showing Edition "+state.ed+" &middot; volumes "+state.vols.join(", ")+lockChipHTML+"</div>");
+  volButtons(state);
   for(const v of state.vols.map(n=>VOLUMES.find(x=>x.v===n))){
     const box=document.createElement("div");box.className="vol";
     box.innerHTML="<h2>"+v.label+"</h2><div class='meta'><span class='"+(v.locked?"canon":"draft")+"'>"+v.proseLabel+"</span> &middot; Edition "+state.ed+" script</div>"+
